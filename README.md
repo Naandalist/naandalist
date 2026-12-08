@@ -15,18 +15,18 @@ Everything else is on [naandalist.com](https://naandalist.com/).
 ```typescript
 Last 7 Days - Updated: 08 December 2026
 
-Total Time: 37 hrs 16 mins
+Total Time: 36 hrs 47 mins
 
-Other             32 hrs 39 mins    ██████████████████████░░░   87.62 %
-Markdown          4 hrs 40 mins     ███░░░░░░░░░░░░░░░░░░░░░░   12.53 %
-Python            2 hrs 11 mins     █▒░░░░░░░░░░░░░░░░░░░░░░░   05.89 %
-XML               1 hr              ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.72 %
-Astro             41 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.85 %
-Shell             24 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.09 %
-Gettext Catalog   13 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 %
-TypeScript        12 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 %
-JSON              12 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 %
-CSS               7 mins            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 %
+Other             32 hrs 12 mins    ██████████████████████░░░   87.55 %
+Markdown          4 hrs 37 mins     ███░░░░░░░░░░░░░░░░░░░░░░   12.57 %
+Python            2 hrs 4 mins      █▒░░░░░░░░░░░░░░░░░░░░░░░   05.62 %
+XML               58 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.66 %
+Astro             41 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.88 %
+Shell             24 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.11 %
+JSON              17 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.81 %
+Gettext Catalog   11 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 %
+CSS               7 mins            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 %
+JavaScript        6 mins            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
 ```
 
 <!--END_SECTION:wakatime-->
