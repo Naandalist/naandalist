@@ -15,17 +15,17 @@ Everything else is on [naandalist.com](https://naandalist.com/).
 ```typescript
 Last 7 Days - Updated: 19 December 2026
 
-Total Time: 28 hrs 48 mins
+Total Time: 28 hrs 44 mins
 
-Other        21 hrs 17 mins    ██████████████████▒░░░░░░   73.90 %
-HTML         4 hrs 6 mins      ███▓░░░░░░░░░░░░░░░░░░░░░   14.28 %
-Markdown     2 hrs 34 mins     ██▒░░░░░░░░░░░░░░░░░░░░░░   08.96 %
-CSS          1 hr 38 mins      █▒░░░░░░░░░░░░░░░░░░░░░░░   05.70 %
-Python       1 hr 31 mins      █▒░░░░░░░░░░░░░░░░░░░░░░░   05.27 %
-TypeScript   1 hr 16 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 %
-Astro        1 hr 4 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 %
-PHP          45 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.65 %
-JavaScript   28 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.64 %
+Other        21 hrs 7 mins     ██████████████████▒░░░░░░   73.47 %
+HTML         4 hrs 6 mins      ███▓░░░░░░░░░░░░░░░░░░░░░   14.31 %
+Markdown     2 hrs 28 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 %
+CSS          1 hr 38 mins      █▒░░░░░░░░░░░░░░░░░░░░░░░   05.71 %
+Python       1 hr 29 mins      █▒░░░░░░░░░░░░░░░░░░░░░░░   05.17 %
+TypeScript   1 hr 22 mins      █▒░░░░░░░░░░░░░░░░░░░░░░░   04.80 %
+Astro        1 hr 11 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 %
+PHP          43 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.55 %
+JavaScript   28 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.65 %
 Go           14 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.82 %
 ```
 
